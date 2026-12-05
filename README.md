@@ -1,12 +1,33 @@
 # XCLAW
 
-**用自然语言指挥安卓手机，自动完成打开应用、点击、滑动、输入和持续浏览等操作。**
+**让安卓手机持续执行任务，按你设定的时长运行，或持续到你叫停。**
 
-**Control an Android phone with natural language to open apps, tap, swipe, type, and browse content.**
+**Keep Android phone tasks running for the duration you request, or until you tell them to stop.**
 
-XCLAW 是一款 AI 安卓自动化工具。配置好模型和消息通道后，你可以通过聊天向手机下达任务。它会查看当前屏幕，判断下一步操作，在手机上执行，并通过通道反馈任务结果。适合希望减少重复手机操作的个人用户，以及想研究手机 AI 助手的开发者。
+XCLAW 是一款以**手机持续任务**为核心的 AI 安卓自动化工具。你可以通过聊天提出“在目标应用浏览两小时”或“一直浏览，直到我叫停”这样的目标。它围绕同一个任务持续查看屏幕、规划下一步、执行操作并记录结果，在任务中接收追加要求，结束时反馈完成或失败原因。
 
-XCLAW is an AI automation tool for Android. After setting up a model and a messaging channel, you can send tasks through chat. It reads the current screen, decides the next action, performs it on the phone, and reports the outcome through the channel. It is intended for people who want to reduce repetitive phone work and developers exploring AI phone assistants.
+XCLAW is an AI automation tool for Android built around **continuous phone tasks**. Through chat, you can request goals such as “Browse the target app for two hours” or “Keep browsing until I tell you to stop.” It keeps observing, planning, acting, and recording results for the same task, accepts follow-up instructions during execution, and reports completion or the reason for failure.
+
+## 核心用途：手机持续任务 / Core purpose: continuous phone tasks
+
+- **按时间执行** — 将“两小时”等要求保存为任务截止时间，持续任务以用户设定的时间为目标。
+  **Run for a requested duration** — Store requests such as “two hours” as a task deadline and continue toward that time target.
+- **持续到叫停** — 支持的浏览任务可以一直运行，直到你发出停止指令。
+  **Run until stopped** — Supported browsing tasks can keep running until you send a stop instruction.
+- **跨轮次接着做** — 内部规划达到轮数限制时，接续同一逻辑任务，保留截止时间、任务事实和去重记录。
+  **Continue across planning rounds** — When an internal planning segment reaches its turn limit, continue the same logical task with its deadline, facts, and deduplication records.
+- **执行中追加要求** — 可以继续补充范围与偏好，也可以查询进度或直接叫停。
+  **Adjust a running task** — Add scope or preference instructions, check progress, or stop the task during execution.
+- **持续任务有反馈** — 接收任务后给出反馈，任务完成或无法继续时报告结果与原因。
+  **Receive task feedback** — Receive acknowledgment when work is accepted and an outcome or explanation when it finishes or cannot continue.
+
+例如，你可以发“浏览推荐内容两小时”，过程中补充“跳过已经看过的内容”，再用“状态”查询进度，或用“停止”提前结束。
+
+For example, send “Browse recommended content for two hours,” then add “Skip content already viewed.” Use “状态” to check progress or “停止” to finish early.
+
+持续执行依赖手机权限、可操作的界面、模型服务与网络。无法恢复的错误会结束任务并报告原因；长时间运行效果需在自己的设备和目标应用上验证。
+
+Continuous execution depends on phone permissions, an accessible interface, the model service, and the network. Unrecoverable errors end the task with an explanation. Validate long-running behavior on your own device and target app.
 
 电商运营小牛马，做点简单分享。
 
