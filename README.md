@@ -8,6 +8,28 @@ XCLAW 是一款以**手机持续任务**为核心的 AI 安卓自动化工具。
 
 XCLAW is an AI automation tool for Android built around **continuous phone tasks**. Through chat, you can request goals such as “Browse the target app for two hours” or “Keep browsing until I tell you to stop.” It keeps observing, planning, acting, and recording results for the same task, accepts follow-up instructions during execution, and reports completion or the reason for failure.
 
+**把真正的 Claude Code 装进安卓手机，让它通过 XCLAW 操作手机、持续完成任务。**
+
+**Install the real Claude Code on an Android phone and let it control the phone and carry out continuous tasks through XCLAW.**
+
+## Claude Code 就在手机里 / Claude Code runs on the phone
+
+手机本地模式会将官方 Claude Code CLI 安装到同一台安卓手机的 Termux/Ubuntu 环境中。它在手机上运行，承接任务与会话，通过 XCLAW 的工具查看屏幕、打开应用、点击、滑动和输入文字，再根据实际执行结果决定下一步。
+
+Phone-local mode installs the official Claude Code CLI in Termux/Ubuntu on the same Android phone. It runs on the phone, handles tasks and sessions, uses XCLAW tools to inspect the screen, open apps, tap, swipe, and type, then decides what to do next from the actual results.
+
+安装配置完成后，可以通过消息通道向它发指令，日常使用无需打开 Claude Code 终端，也无需一直连接电脑。Claude Code 程序在手机本地运行，模型推理通过使用者配置的在线 API 完成，支持兼容的模型服务。
+
+After setup, send instructions through a messaging channel. Everyday use does not require opening the Claude Code terminal or keeping a computer connected. The Claude Code program runs locally on the phone, while model inference uses the online API configured by the user, with compatible model services supported.
+
+例如，发出“在目标应用浏览两小时”，手机里的 Claude Code 会通过 XCLAW 观察界面、调用手机工具，并在内部规划段交接后继续同一个任务。任务运行过程中仍可追加要求、查询状态或叫停。
+
+For example, request “Browse the target app for two hours.” Claude Code on the phone uses XCLAW to observe the interface and call phone tools, continuing the same task across internal planning segments. You can add instructions, check status, or stop the task while it runs.
+
+手机本地安装步骤见 [运行环境说明 / Runtime setup](docs/RUNTIME.md)。
+
+See [Runtime setup](docs/RUNTIME.md) for phone-local installation steps.
+
 ## 核心用途：手机持续任务 / Core purpose: continuous phone tasks
 
 - **按时间执行** — 将“两小时”等要求保存为任务截止时间，持续任务以用户设定的时间为目标。
