@@ -1,0 +1,16 @@
+<resources>
+    <string name="runtime_backend">思考与会话框架</string>
+    <string name="runtime_native">模型 API 直连</string>
+    <string name="runtime_phone_cli">手机本地 Claude Code（Termux）</string>
+    <string name="runtime_status_phone">运行：手机本地 Claude Code\n模型：%1$s</string>
+    <string name="runtime_status_native">运行：模型 API 直连\n模型：%1$s</string>
+    <string name="claude_provider">模型接入方式</string>
+    <string name="claude_native">Claude 官方 API</string>
+    <string name="claude_compatible">兼容接口（MiniMax 等）</string>
+    <string name="claude_probe">检测接口并读取可用模型</string>
+    <string name="claude_probe_running">正在检测接口…</string>
+    <string name="claude_probe_none">该接口没有列出可用模型</string>
+    <string name="claude_required">请填写实际的模型 ID</string>
+    <string name="claude_https_required">请使用 HTTPS 模型接口</string>
+    <string name="claude_probe_failed">接口检测失败：%1$s</string>
+</resources>

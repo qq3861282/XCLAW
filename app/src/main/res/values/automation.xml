@@ -1,0 +1,5 @@
+<resources>
+    <string name="automation_resume">Start receiving tasks</string>
+    <string name="automation_pause">Pause automatic tasks</string>
+    <string name="automation_config_required">Configure your model first</string>
+</resources>

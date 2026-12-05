@@ -1,0 +1,7 @@
+<resources>
+    <string name="wechat_health_connected">微信：轮询正常（接口接受不代表客户端已送达）。</string>
+    <string name="wechat_health_auth">微信：登录凭证被拒绝，需要重新登录。</string>
+    <string name="wechat_health_retry">微信：连接异常，正在自动重试。</string>
+    <string name="wechat_health_connecting">微信：正在连接。</string>
+    <string name="wechat_health_stopped">微信：未运行或未配置。</string>
+</resources>

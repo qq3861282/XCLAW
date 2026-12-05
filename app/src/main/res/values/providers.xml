@@ -1,0 +1,20 @@
+<resources>
+    <string name="author_credit" translatable="false">电商运营小牛马 · Based on ApkClaw</string>
+    <string name="provider_vendor">Model provider</string>
+    <string name="provider_custom">Custom endpoint</string>
+    <string name="provider_anthropic">Anthropic · Official</string>
+    <string name="provider_minimax">MiniMax · Official (China)</string>
+    <string name="provider_deepseek">DeepSeek · Official</string>
+    <string name="provider_kimi">Kimi Code · Official</string>
+    <string name="provider_protocol">API format</string>
+    <string name="provider_openai">OpenAI compatible</string>
+    <string name="provider_anthropic_protocol">Anthropic Messages compatible</string>
+    <string name="provider_cli_hint">Phone-local Claude Code uses the Anthropic Messages compatible endpoint. Each provider needs its own key.</string>
+    <string name="provider_native_hint">Direct API mode uses the provider’s compatible API. Enter a model ID available to your account, or load its model list.</string>
+    <string name="provider_kimi_hint">Kimi Code uses the phone-local Claude Code runtime and a Kimi Code key. Its model options depend on your membership.</string>
+    <string name="provider_kimi_cli_required">Select phone-local Claude Code to use Kimi Code.</string>
+    <string name="provider_host_changed">Endpoint host changed. Enter the key for this endpoint again.</string>
+    <string name="provider_wrong_host">This address belongs to another provider. Choose Custom for a gateway.</string>
+    <string name="provider_no_models">This endpoint did not return a model list. Enter an available model ID manually.</string>
+    <string name="provider_https_required">Enter an HTTPS base URL without embedded credentials, query parameters, or fragments.</string>
+</resources>

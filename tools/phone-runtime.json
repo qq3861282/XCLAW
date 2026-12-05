@@ -1,0 +1,18 @@
+{
+  "claudeVersion": "2.1.319",
+  "autoUpdate": false,
+  "files": [
+    {
+      "name": "ubuntu-arm64.oci.tar",
+      "sha256": "44c1bec5c372bf60fb32d7da9788f274c392af1015b9ed1609a2c8c6f6ade094"
+    },
+    {
+      "name": "node-v24.22.1-linux-arm64.tar.xz",
+      "sha256": "dbabf7a1cbf947e6059ffad2c27b80041db97dea1e553b62afdee7f13fca336e"
+    },
+    {
+      "name": "claude-code-linux-arm64-2.1.319.tgz",
+      "sha256": "f1ce44ea6a383ff39463e82906ad2d9d6fe1bc92976d2ac38da965b15a6f8036"
+    }
+  ]
+}

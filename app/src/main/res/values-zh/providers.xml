@@ -1,0 +1,19 @@
+<resources>
+    <string name="provider_vendor">模型厂商</string>
+    <string name="provider_custom">自定义接口（N8NX 等）</string>
+    <string name="provider_anthropic">Anthropic 官方</string>
+    <string name="provider_minimax">MiniMax 官方（中国区）</string>
+    <string name="provider_deepseek">DeepSeek 官方</string>
+    <string name="provider_kimi">Kimi Code 官方</string>
+    <string name="provider_protocol">接口格式</string>
+    <string name="provider_openai">OpenAI 兼容</string>
+    <string name="provider_anthropic_protocol">Anthropic Messages 兼容</string>
+    <string name="provider_cli_hint">手机本地 Claude Code 使用 Anthropic Messages 兼容地址。各厂商需要填写各自的 Key。</string>
+    <string name="provider_native_hint">API 直连使用厂商兼容接口。请填写账号可用的模型 ID，也可读取接口模型列表。</string>
+    <string name="provider_kimi_hint">Kimi Code 使用手机本地 Claude Code 和 Kimi Code Key，可用模型以账号会员权益为准。</string>
+    <string name="provider_kimi_cli_required">Kimi Code 请使用“手机本地 Claude Code”。</string>
+    <string name="provider_host_changed">接口域名已变化，请重新填写此接口的 Key。</string>
+    <string name="provider_wrong_host">该地址不属于所选官方厂商；使用网关请选“自定义接口”。</string>
+    <string name="provider_no_models">该接口未返回模型列表，请手动填写账号可用的模型 ID。</string>
+    <string name="provider_https_required">请填写 HTTPS Base URL，不包含内嵌凭证、查询参数或片段。</string>
+</resources>

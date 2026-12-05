@@ -1,0 +1,18 @@
+XCLAW
+
+Derived from ApkClaw by apkclaw-team and its contributors.
+Upstream: https://github.com/apkclaw-team/ApkClaw
+The upstream Apache License 2.0 is preserved in LICENSE.
+Existing source attribution and copyright notices are retained.
+
+XCLAW derivative modifications and public documentation
+Copyright 2026 qq3861282 (电商运营小牛马)
+Licensed under the Apache License, Version 2.0.
+
+XCLAW is an independently maintained derivative project.
+Third-party runtimes and dependencies retain their own licenses.
+
+XCLAW 基于 apkclaw-team 及贡献者的 ApkClaw 二次开发。
+保留上游 Apache 2.0 许可证与源码署名。
+本项目由 qq3861282（电商运营小牛马）独立维护。
+第三方运行环境与依赖适用其各自许可证。

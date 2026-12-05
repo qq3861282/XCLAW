@@ -1,0 +1,16 @@
+<resources>
+    <string name="runtime_backend">Agent runtime</string>
+    <string name="runtime_native">Direct model API</string>
+    <string name="runtime_phone_cli">Claude Code on this phone (Termux)</string>
+    <string name="runtime_status_phone">Runtime: Claude Code on this phone\nModel: %1$s</string>
+    <string name="runtime_status_native">Runtime: Direct model API\nModel: %1$s</string>
+    <string name="claude_provider">Model connection</string>
+    <string name="claude_native">Claude API</string>
+    <string name="claude_compatible">Compatible API (MiniMax, etc.)</string>
+    <string name="claude_probe">Load available models</string>
+    <string name="claude_probe_running">Checking connection…</string>
+    <string name="claude_probe_none">This endpoint did not list any models</string>
+    <string name="claude_required">Enter an actual model ID</string>
+    <string name="claude_https_required">Use an HTTPS API endpoint</string>
+    <string name="claude_probe_failed">Connection failed: %1$s</string>
+</resources>

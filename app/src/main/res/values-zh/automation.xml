@@ -1,0 +1,5 @@
+<resources>
+    <string name="automation_resume">开始接收任务</string>
+    <string name="automation_pause">暂停自动任务</string>
+    <string name="automation_config_required">请先配置模型</string>
+</resources>

@@ -1,0 +1,7 @@
+<resources>
+    <string name="wechat_health_connected">WeChat: polling is healthy (API acceptance does not prove delivery).</string>
+    <string name="wechat_health_auth">WeChat: credential rejected. Sign in again.</string>
+    <string name="wechat_health_retry">WeChat: connection failed; retrying automatically.</string>
+    <string name="wechat_health_connecting">WeChat: connecting.</string>
+    <string name="wechat_health_stopped">WeChat: not running or not configured.</string>
+</resources>
